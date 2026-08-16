@@ -1,4 +1,4 @@
-# Library Management System — REST API
+# Library Management System - REST API
 
 Spring Boot 3.x / Java 21 REST API for book, member, and loan management,
 with JWT role-based auth and fine/due-date logic.
