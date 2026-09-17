@@ -137,4 +137,4 @@ curl http://localhost:8080/api/loans \
   volume; would need pagination at larger scale.
 - **Admin provisioning**: there's no API endpoint to promote a member to
   `ADMIN`. This is intentional — it's done via a direct database update to
-  keep privilege escalation out of the public API surface entirely.
+  keep privilege escalation out of the public API surface entirely
